@@ -1,0 +1,3502 @@
+[
+  {
+    "run_id": "run-000001",
+    "status": "failure",
+    "score": 6,
+    "duration_ms": 1067,
+    "timestamp": "2026-01-01T00:01:00Z"
+  },
+  {
+    "run_id": "run-000002",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 606,
+    "timestamp": "2026-01-01T00:02:00Z"
+  },
+  {
+    "run_id": "run-000003",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 211,
+    "timestamp": "2026-01-01T00:03:00Z"
+  },
+  {
+    "run_id": "run-000004",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 248,
+    "timestamp": "2026-01-01T00:04:00Z"
+  },
+  {
+    "run_id": "run-000005",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 285,
+    "timestamp": "2026-01-01T00:05:00Z"
+  },
+  {
+    "run_id": "run-000006",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 322,
+    "timestamp": "2026-01-01T00:06:00Z"
+  },
+  {
+    "run_id": "run-000007",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 359,
+    "timestamp": "2026-01-01T00:07:00Z"
+  },
+  {
+    "run_id": "run-000008",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 396,
+    "timestamp": "2026-01-01T00:08:00Z"
+  },
+  {
+    "run_id": "run-000009",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 433,
+    "timestamp": "2026-01-01T00:09:00Z"
+  },
+  {
+    "run_id": "run-000010",
+    "status": "failure",
+    "score": 15,
+    "duration_ms": 1670,
+    "timestamp": "2026-01-01T00:10:00Z"
+  },
+  {
+    "run_id": "run-000011",
+    "status": "failure",
+    "score": 16,
+    "duration_ms": 1737,
+    "timestamp": "2026-01-01T00:11:00Z"
+  },
+  {
+    "run_id": "run-000012",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1136,
+    "timestamp": "2026-01-01T00:12:00Z"
+  },
+  {
+    "run_id": "run-000013",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 581,
+    "timestamp": "2026-01-01T00:13:00Z"
+  },
+  {
+    "run_id": "run-000014",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 618,
+    "timestamp": "2026-01-01T00:14:00Z"
+  },
+  {
+    "run_id": "run-000015",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 655,
+    "timestamp": "2026-01-01T00:15:00Z"
+  },
+  {
+    "run_id": "run-000016",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 692,
+    "timestamp": "2026-01-01T00:16:00Z"
+  },
+  {
+    "run_id": "run-000017",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 729,
+    "timestamp": "2026-01-01T00:17:00Z"
+  },
+  {
+    "run_id": "run-000018",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 766,
+    "timestamp": "2026-01-01T00:18:00Z"
+  },
+  {
+    "run_id": "run-000019",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 803,
+    "timestamp": "2026-01-01T00:19:00Z"
+  },
+  {
+    "run_id": "run-000020",
+    "status": "failure",
+    "score": 25,
+    "duration_ms": 2340,
+    "timestamp": "2026-01-01T00:20:00Z"
+  },
+  {
+    "run_id": "run-000021",
+    "status": "failure",
+    "score": 26,
+    "duration_ms": 2407,
+    "timestamp": "2026-01-01T00:21:00Z"
+  },
+  {
+    "run_id": "run-000022",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 1666,
+    "timestamp": "2026-01-01T00:22:00Z"
+  },
+  {
+    "run_id": "run-000023",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 951,
+    "timestamp": "2026-01-01T00:23:00Z"
+  },
+  {
+    "run_id": "run-000024",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 988,
+    "timestamp": "2026-01-01T00:24:00Z"
+  },
+  {
+    "run_id": "run-000025",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1025,
+    "timestamp": "2026-01-01T00:25:00Z"
+  },
+  {
+    "run_id": "run-000026",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 1062,
+    "timestamp": "2026-01-01T00:26:00Z"
+  },
+  {
+    "run_id": "run-000027",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 1099,
+    "timestamp": "2026-01-01T00:27:00Z"
+  },
+  {
+    "run_id": "run-000028",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 1136,
+    "timestamp": "2026-01-01T00:28:00Z"
+  },
+  {
+    "run_id": "run-000029",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1173,
+    "timestamp": "2026-01-01T00:29:00Z"
+  },
+  {
+    "run_id": "run-000030",
+    "status": "failure",
+    "score": 35,
+    "duration_ms": 3010,
+    "timestamp": "2026-01-01T00:30:00Z"
+  },
+  {
+    "run_id": "run-000031",
+    "status": "failure",
+    "score": 36,
+    "duration_ms": 3077,
+    "timestamp": "2026-01-01T00:31:00Z"
+  },
+  {
+    "run_id": "run-000032",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 2196,
+    "timestamp": "2026-01-01T00:32:00Z"
+  },
+  {
+    "run_id": "run-000033",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1321,
+    "timestamp": "2026-01-01T00:33:00Z"
+  },
+  {
+    "run_id": "run-000034",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1358,
+    "timestamp": "2026-01-01T00:34:00Z"
+  },
+  {
+    "run_id": "run-000035",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1395,
+    "timestamp": "2026-01-01T00:35:00Z"
+  },
+  {
+    "run_id": "run-000036",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1432,
+    "timestamp": "2026-01-01T00:36:00Z"
+  },
+  {
+    "run_id": "run-000037",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 1469,
+    "timestamp": "2026-01-01T00:37:00Z"
+  },
+  {
+    "run_id": "run-000038",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 1506,
+    "timestamp": "2026-01-01T00:38:00Z"
+  },
+  {
+    "run_id": "run-000039",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 1543,
+    "timestamp": "2026-01-01T00:39:00Z"
+  },
+  {
+    "run_id": "run-000040",
+    "status": "failure",
+    "score": 45,
+    "duration_ms": 3680,
+    "timestamp": "2026-01-01T00:40:00Z"
+  },
+  {
+    "run_id": "run-000041",
+    "status": "failure",
+    "score": 46,
+    "duration_ms": 3747,
+    "timestamp": "2026-01-01T00:41:00Z"
+  },
+  {
+    "run_id": "run-000042",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2726,
+    "timestamp": "2026-01-01T00:42:00Z"
+  },
+  {
+    "run_id": "run-000043",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 1691,
+    "timestamp": "2026-01-01T00:43:00Z"
+  },
+  {
+    "run_id": "run-000044",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 1728,
+    "timestamp": "2026-01-01T00:44:00Z"
+  },
+  {
+    "run_id": "run-000045",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1765,
+    "timestamp": "2026-01-01T00:45:00Z"
+  },
+  {
+    "run_id": "run-000046",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1802,
+    "timestamp": "2026-01-01T00:46:00Z"
+  },
+  {
+    "run_id": "run-000047",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 1839,
+    "timestamp": "2026-01-01T00:47:00Z"
+  },
+  {
+    "run_id": "run-000048",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1876,
+    "timestamp": "2026-01-01T00:48:00Z"
+  },
+  {
+    "run_id": "run-000049",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 1913,
+    "timestamp": "2026-01-01T00:49:00Z"
+  },
+  {
+    "run_id": "run-000050",
+    "status": "failure",
+    "score": 10,
+    "duration_ms": 4350,
+    "timestamp": "2026-01-01T00:50:00Z"
+  },
+  {
+    "run_id": "run-000051",
+    "status": "failure",
+    "score": 11,
+    "duration_ms": 4417,
+    "timestamp": "2026-01-01T00:51:00Z"
+  },
+  {
+    "run_id": "run-000052",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 756,
+    "timestamp": "2026-01-01T00:52:00Z"
+  },
+  {
+    "run_id": "run-000053",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 161,
+    "timestamp": "2026-01-01T00:53:00Z"
+  },
+  {
+    "run_id": "run-000054",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 198,
+    "timestamp": "2026-01-01T00:54:00Z"
+  },
+  {
+    "run_id": "run-000055",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 235,
+    "timestamp": "2026-01-01T00:55:00Z"
+  },
+  {
+    "run_id": "run-000056",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 272,
+    "timestamp": "2026-01-01T00:56:00Z"
+  },
+  {
+    "run_id": "run-000057",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 309,
+    "timestamp": "2026-01-01T00:57:00Z"
+  },
+  {
+    "run_id": "run-000058",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 346,
+    "timestamp": "2026-01-01T00:58:00Z"
+  },
+  {
+    "run_id": "run-000059",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 383,
+    "timestamp": "2026-01-01T00:59:00Z"
+  },
+  {
+    "run_id": "run-000060",
+    "status": "failure",
+    "score": 20,
+    "duration_ms": 1520,
+    "timestamp": "2026-01-01T01:00:00Z"
+  },
+  {
+    "run_id": "run-000061",
+    "status": "failure",
+    "score": 21,
+    "duration_ms": 1587,
+    "timestamp": "2026-01-01T01:01:00Z"
+  },
+  {
+    "run_id": "run-000062",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1286,
+    "timestamp": "2026-01-01T01:02:00Z"
+  },
+  {
+    "run_id": "run-000063",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 531,
+    "timestamp": "2026-01-01T01:03:00Z"
+  },
+  {
+    "run_id": "run-000064",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 568,
+    "timestamp": "2026-01-01T01:04:00Z"
+  },
+  {
+    "run_id": "run-000065",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 605,
+    "timestamp": "2026-01-01T01:05:00Z"
+  },
+  {
+    "run_id": "run-000066",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 642,
+    "timestamp": "2026-01-01T01:06:00Z"
+  },
+  {
+    "run_id": "run-000067",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 679,
+    "timestamp": "2026-01-01T01:07:00Z"
+  },
+  {
+    "run_id": "run-000068",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 716,
+    "timestamp": "2026-01-01T01:08:00Z"
+  },
+  {
+    "run_id": "run-000069",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 753,
+    "timestamp": "2026-01-01T01:09:00Z"
+  },
+  {
+    "run_id": "run-000070",
+    "status": "failure",
+    "score": 30,
+    "duration_ms": 2190,
+    "timestamp": "2026-01-01T01:10:00Z"
+  },
+  {
+    "run_id": "run-000071",
+    "status": "failure",
+    "score": 31,
+    "duration_ms": 2257,
+    "timestamp": "2026-01-01T01:11:00Z"
+  },
+  {
+    "run_id": "run-000072",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1816,
+    "timestamp": "2026-01-01T01:12:00Z"
+  },
+  {
+    "run_id": "run-000073",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 901,
+    "timestamp": "2026-01-01T01:13:00Z"
+  },
+  {
+    "run_id": "run-000074",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 938,
+    "timestamp": "2026-01-01T01:14:00Z"
+  },
+  {
+    "run_id": "run-000075",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 975,
+    "timestamp": "2026-01-01T01:15:00Z"
+  },
+  {
+    "run_id": "run-000076",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1012,
+    "timestamp": "2026-01-01T01:16:00Z"
+  },
+  {
+    "run_id": "run-000077",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1049,
+    "timestamp": "2026-01-01T01:17:00Z"
+  },
+  {
+    "run_id": "run-000078",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 1086,
+    "timestamp": "2026-01-01T01:18:00Z"
+  },
+  {
+    "run_id": "run-000079",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1123,
+    "timestamp": "2026-01-01T01:19:00Z"
+  },
+  {
+    "run_id": "run-000080",
+    "status": "failure",
+    "score": 40,
+    "duration_ms": 2860,
+    "timestamp": "2026-01-01T01:20:00Z"
+  },
+  {
+    "run_id": "run-000081",
+    "status": "failure",
+    "score": 41,
+    "duration_ms": 2927,
+    "timestamp": "2026-01-01T01:21:00Z"
+  },
+  {
+    "run_id": "run-000082",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 2346,
+    "timestamp": "2026-01-01T01:22:00Z"
+  },
+  {
+    "run_id": "run-000083",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 1271,
+    "timestamp": "2026-01-01T01:23:00Z"
+  },
+  {
+    "run_id": "run-000084",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 1308,
+    "timestamp": "2026-01-01T01:24:00Z"
+  },
+  {
+    "run_id": "run-000085",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 1345,
+    "timestamp": "2026-01-01T01:25:00Z"
+  },
+  {
+    "run_id": "run-000086",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1382,
+    "timestamp": "2026-01-01T01:26:00Z"
+  },
+  {
+    "run_id": "run-000087",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1419,
+    "timestamp": "2026-01-01T01:27:00Z"
+  },
+  {
+    "run_id": "run-000088",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 1456,
+    "timestamp": "2026-01-01T01:28:00Z"
+  },
+  {
+    "run_id": "run-000089",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 1493,
+    "timestamp": "2026-01-01T01:29:00Z"
+  },
+  {
+    "run_id": "run-000090",
+    "status": "failure",
+    "score": 5,
+    "duration_ms": 3530,
+    "timestamp": "2026-01-01T01:30:00Z"
+  },
+  {
+    "run_id": "run-000091",
+    "status": "failure",
+    "score": 6,
+    "duration_ms": 3597,
+    "timestamp": "2026-01-01T01:31:00Z"
+  },
+  {
+    "run_id": "run-000092",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 2876,
+    "timestamp": "2026-01-01T01:32:00Z"
+  },
+  {
+    "run_id": "run-000093",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 1641,
+    "timestamp": "2026-01-01T01:33:00Z"
+  },
+  {
+    "run_id": "run-000094",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 1678,
+    "timestamp": "2026-01-01T01:34:00Z"
+  },
+  {
+    "run_id": "run-000095",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1715,
+    "timestamp": "2026-01-01T01:35:00Z"
+  },
+  {
+    "run_id": "run-000096",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1752,
+    "timestamp": "2026-01-01T01:36:00Z"
+  },
+  {
+    "run_id": "run-000097",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1789,
+    "timestamp": "2026-01-01T01:37:00Z"
+  },
+  {
+    "run_id": "run-000098",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1826,
+    "timestamp": "2026-01-01T01:38:00Z"
+  },
+  {
+    "run_id": "run-000099",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 1863,
+    "timestamp": "2026-01-01T01:39:00Z"
+  },
+  {
+    "run_id": "run-000100",
+    "status": "failure",
+    "score": 15,
+    "duration_ms": 4200,
+    "timestamp": "2026-01-01T01:40:00Z"
+  },
+  {
+    "run_id": "run-000101",
+    "status": "failure",
+    "score": 16,
+    "duration_ms": 4267,
+    "timestamp": "2026-01-01T01:41:00Z"
+  },
+  {
+    "run_id": "run-000102",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 906,
+    "timestamp": "2026-01-01T01:42:00Z"
+  },
+  {
+    "run_id": "run-000103",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 111,
+    "timestamp": "2026-01-01T01:43:00Z"
+  },
+  {
+    "run_id": "run-000104",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 148,
+    "timestamp": "2026-01-01T01:44:00Z"
+  },
+  {
+    "run_id": "run-000105",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 185,
+    "timestamp": "2026-01-01T01:45:00Z"
+  },
+  {
+    "run_id": "run-000106",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 222,
+    "timestamp": "2026-01-01T01:46:00Z"
+  },
+  {
+    "run_id": "run-000107",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 259,
+    "timestamp": "2026-01-01T01:47:00Z"
+  },
+  {
+    "run_id": "run-000108",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 296,
+    "timestamp": "2026-01-01T01:48:00Z"
+  },
+  {
+    "run_id": "run-000109",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 333,
+    "timestamp": "2026-01-01T01:49:00Z"
+  },
+  {
+    "run_id": "run-000110",
+    "status": "failure",
+    "score": 25,
+    "duration_ms": 1370,
+    "timestamp": "2026-01-01T01:50:00Z"
+  },
+  {
+    "run_id": "run-000111",
+    "status": "failure",
+    "score": 26,
+    "duration_ms": 1437,
+    "timestamp": "2026-01-01T01:51:00Z"
+  },
+  {
+    "run_id": "run-000112",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 1436,
+    "timestamp": "2026-01-01T01:52:00Z"
+  },
+  {
+    "run_id": "run-000113",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 481,
+    "timestamp": "2026-01-01T01:53:00Z"
+  },
+  {
+    "run_id": "run-000114",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 518,
+    "timestamp": "2026-01-01T01:54:00Z"
+  },
+  {
+    "run_id": "run-000115",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 555,
+    "timestamp": "2026-01-01T01:55:00Z"
+  },
+  {
+    "run_id": "run-000116",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 592,
+    "timestamp": "2026-01-01T01:56:00Z"
+  },
+  {
+    "run_id": "run-000117",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 629,
+    "timestamp": "2026-01-01T01:57:00Z"
+  },
+  {
+    "run_id": "run-000118",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 666,
+    "timestamp": "2026-01-01T01:58:00Z"
+  },
+  {
+    "run_id": "run-000119",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 703,
+    "timestamp": "2026-01-01T01:59:00Z"
+  },
+  {
+    "run_id": "run-000120",
+    "status": "failure",
+    "score": 35,
+    "duration_ms": 2040,
+    "timestamp": "2026-01-01T02:00:00Z"
+  },
+  {
+    "run_id": "run-000121",
+    "status": "failure",
+    "score": 36,
+    "duration_ms": 2107,
+    "timestamp": "2026-01-01T02:01:00Z"
+  },
+  {
+    "run_id": "run-000122",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1966,
+    "timestamp": "2026-01-01T02:02:00Z"
+  },
+  {
+    "run_id": "run-000123",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 851,
+    "timestamp": "2026-01-01T02:03:00Z"
+  },
+  {
+    "run_id": "run-000124",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 888,
+    "timestamp": "2026-01-01T02:04:00Z"
+  },
+  {
+    "run_id": "run-000125",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 925,
+    "timestamp": "2026-01-01T02:05:00Z"
+  },
+  {
+    "run_id": "run-000126",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 962,
+    "timestamp": "2026-01-01T02:06:00Z"
+  },
+  {
+    "run_id": "run-000127",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 999,
+    "timestamp": "2026-01-01T02:07:00Z"
+  },
+  {
+    "run_id": "run-000128",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1036,
+    "timestamp": "2026-01-01T02:08:00Z"
+  },
+  {
+    "run_id": "run-000129",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1073,
+    "timestamp": "2026-01-01T02:09:00Z"
+  },
+  {
+    "run_id": "run-000130",
+    "status": "failure",
+    "score": 45,
+    "duration_ms": 2710,
+    "timestamp": "2026-01-01T02:10:00Z"
+  },
+  {
+    "run_id": "run-000131",
+    "status": "failure",
+    "score": 46,
+    "duration_ms": 2777,
+    "timestamp": "2026-01-01T02:11:00Z"
+  },
+  {
+    "run_id": "run-000132",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2496,
+    "timestamp": "2026-01-01T02:12:00Z"
+  },
+  {
+    "run_id": "run-000133",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 1221,
+    "timestamp": "2026-01-01T02:13:00Z"
+  },
+  {
+    "run_id": "run-000134",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 1258,
+    "timestamp": "2026-01-01T02:14:00Z"
+  },
+  {
+    "run_id": "run-000135",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 1295,
+    "timestamp": "2026-01-01T02:15:00Z"
+  },
+  {
+    "run_id": "run-000136",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 1332,
+    "timestamp": "2026-01-01T02:16:00Z"
+  },
+  {
+    "run_id": "run-000137",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 1369,
+    "timestamp": "2026-01-01T02:17:00Z"
+  },
+  {
+    "run_id": "run-000138",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1406,
+    "timestamp": "2026-01-01T02:18:00Z"
+  },
+  {
+    "run_id": "run-000139",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1443,
+    "timestamp": "2026-01-01T02:19:00Z"
+  },
+  {
+    "run_id": "run-000140",
+    "status": "failure",
+    "score": 10,
+    "duration_ms": 3380,
+    "timestamp": "2026-01-01T02:20:00Z"
+  },
+  {
+    "run_id": "run-000141",
+    "status": "failure",
+    "score": 11,
+    "duration_ms": 3447,
+    "timestamp": "2026-01-01T02:21:00Z"
+  },
+  {
+    "run_id": "run-000142",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 526,
+    "timestamp": "2026-01-01T02:22:00Z"
+  },
+  {
+    "run_id": "run-000143",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 1591,
+    "timestamp": "2026-01-01T02:23:00Z"
+  },
+  {
+    "run_id": "run-000144",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 1628,
+    "timestamp": "2026-01-01T02:24:00Z"
+  },
+  {
+    "run_id": "run-000145",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 1665,
+    "timestamp": "2026-01-01T02:25:00Z"
+  },
+  {
+    "run_id": "run-000146",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 1702,
+    "timestamp": "2026-01-01T02:26:00Z"
+  },
+  {
+    "run_id": "run-000147",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 1739,
+    "timestamp": "2026-01-01T02:27:00Z"
+  },
+  {
+    "run_id": "run-000148",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1776,
+    "timestamp": "2026-01-01T02:28:00Z"
+  },
+  {
+    "run_id": "run-000149",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1813,
+    "timestamp": "2026-01-01T02:29:00Z"
+  },
+  {
+    "run_id": "run-000150",
+    "status": "failure",
+    "score": 20,
+    "duration_ms": 4050,
+    "timestamp": "2026-01-01T02:30:00Z"
+  },
+  {
+    "run_id": "run-000151",
+    "status": "failure",
+    "score": 21,
+    "duration_ms": 4117,
+    "timestamp": "2026-01-01T02:31:00Z"
+  },
+  {
+    "run_id": "run-000152",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1056,
+    "timestamp": "2026-01-01T02:32:00Z"
+  },
+  {
+    "run_id": "run-000153",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1961,
+    "timestamp": "2026-01-01T02:33:00Z"
+  },
+  {
+    "run_id": "run-000154",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 1998,
+    "timestamp": "2026-01-01T02:34:00Z"
+  },
+  {
+    "run_id": "run-000155",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 135,
+    "timestamp": "2026-01-01T02:35:00Z"
+  },
+  {
+    "run_id": "run-000156",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 172,
+    "timestamp": "2026-01-01T02:36:00Z"
+  },
+  {
+    "run_id": "run-000157",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 209,
+    "timestamp": "2026-01-01T02:37:00Z"
+  },
+  {
+    "run_id": "run-000158",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 246,
+    "timestamp": "2026-01-01T02:38:00Z"
+  },
+  {
+    "run_id": "run-000159",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 283,
+    "timestamp": "2026-01-01T02:39:00Z"
+  },
+  {
+    "run_id": "run-000160",
+    "status": "failure",
+    "score": 30,
+    "duration_ms": 1220,
+    "timestamp": "2026-01-01T02:40:00Z"
+  },
+  {
+    "run_id": "run-000161",
+    "status": "failure",
+    "score": 31,
+    "duration_ms": 1287,
+    "timestamp": "2026-01-01T02:41:00Z"
+  },
+  {
+    "run_id": "run-000162",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1586,
+    "timestamp": "2026-01-01T02:42:00Z"
+  },
+  {
+    "run_id": "run-000163",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 431,
+    "timestamp": "2026-01-01T02:43:00Z"
+  },
+  {
+    "run_id": "run-000164",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 468,
+    "timestamp": "2026-01-01T02:44:00Z"
+  },
+  {
+    "run_id": "run-000165",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 505,
+    "timestamp": "2026-01-01T02:45:00Z"
+  },
+  {
+    "run_id": "run-000166",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 542,
+    "timestamp": "2026-01-01T02:46:00Z"
+  },
+  {
+    "run_id": "run-000167",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 579,
+    "timestamp": "2026-01-01T02:47:00Z"
+  },
+  {
+    "run_id": "run-000168",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 616,
+    "timestamp": "2026-01-01T02:48:00Z"
+  },
+  {
+    "run_id": "run-000169",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 653,
+    "timestamp": "2026-01-01T02:49:00Z"
+  },
+  {
+    "run_id": "run-000170",
+    "status": "failure",
+    "score": 40,
+    "duration_ms": 1890,
+    "timestamp": "2026-01-01T02:50:00Z"
+  },
+  {
+    "run_id": "run-000171",
+    "status": "failure",
+    "score": 41,
+    "duration_ms": 1957,
+    "timestamp": "2026-01-01T02:51:00Z"
+  },
+  {
+    "run_id": "run-000172",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 2116,
+    "timestamp": "2026-01-01T02:52:00Z"
+  },
+  {
+    "run_id": "run-000173",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 801,
+    "timestamp": "2026-01-01T02:53:00Z"
+  },
+  {
+    "run_id": "run-000174",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 838,
+    "timestamp": "2026-01-01T02:54:00Z"
+  },
+  {
+    "run_id": "run-000175",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 875,
+    "timestamp": "2026-01-01T02:55:00Z"
+  },
+  {
+    "run_id": "run-000176",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 912,
+    "timestamp": "2026-01-01T02:56:00Z"
+  },
+  {
+    "run_id": "run-000177",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 949,
+    "timestamp": "2026-01-01T02:57:00Z"
+  },
+  {
+    "run_id": "run-000178",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 986,
+    "timestamp": "2026-01-01T02:58:00Z"
+  },
+  {
+    "run_id": "run-000179",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1023,
+    "timestamp": "2026-01-01T02:59:00Z"
+  },
+  {
+    "run_id": "run-000180",
+    "status": "failure",
+    "score": 5,
+    "duration_ms": 2560,
+    "timestamp": "2026-01-01T03:00:00Z"
+  },
+  {
+    "run_id": "run-000181",
+    "status": "failure",
+    "score": 6,
+    "duration_ms": 2627,
+    "timestamp": "2026-01-01T03:01:00Z"
+  },
+  {
+    "run_id": "run-000182",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 2646,
+    "timestamp": "2026-01-01T03:02:00Z"
+  },
+  {
+    "run_id": "run-000183",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 1171,
+    "timestamp": "2026-01-01T03:03:00Z"
+  },
+  {
+    "run_id": "run-000184",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1208,
+    "timestamp": "2026-01-01T03:04:00Z"
+  },
+  {
+    "run_id": "run-000185",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 1245,
+    "timestamp": "2026-01-01T03:05:00Z"
+  },
+  {
+    "run_id": "run-000186",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 1282,
+    "timestamp": "2026-01-01T03:06:00Z"
+  },
+  {
+    "run_id": "run-000187",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 1319,
+    "timestamp": "2026-01-01T03:07:00Z"
+  },
+  {
+    "run_id": "run-000188",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1356,
+    "timestamp": "2026-01-01T03:08:00Z"
+  },
+  {
+    "run_id": "run-000189",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1393,
+    "timestamp": "2026-01-01T03:09:00Z"
+  },
+  {
+    "run_id": "run-000190",
+    "status": "failure",
+    "score": 15,
+    "duration_ms": 3230,
+    "timestamp": "2026-01-01T03:10:00Z"
+  },
+  {
+    "run_id": "run-000191",
+    "status": "failure",
+    "score": 16,
+    "duration_ms": 3297,
+    "timestamp": "2026-01-01T03:11:00Z"
+  },
+  {
+    "run_id": "run-000192",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 676,
+    "timestamp": "2026-01-01T03:12:00Z"
+  },
+  {
+    "run_id": "run-000193",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 1541,
+    "timestamp": "2026-01-01T03:13:00Z"
+  },
+  {
+    "run_id": "run-000194",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 1578,
+    "timestamp": "2026-01-01T03:14:00Z"
+  },
+  {
+    "run_id": "run-000195",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 1615,
+    "timestamp": "2026-01-01T03:15:00Z"
+  },
+  {
+    "run_id": "run-000196",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 1652,
+    "timestamp": "2026-01-01T03:16:00Z"
+  },
+  {
+    "run_id": "run-000197",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 1689,
+    "timestamp": "2026-01-01T03:17:00Z"
+  },
+  {
+    "run_id": "run-000198",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 1726,
+    "timestamp": "2026-01-01T03:18:00Z"
+  },
+  {
+    "run_id": "run-000199",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 1763,
+    "timestamp": "2026-01-01T03:19:00Z"
+  },
+  {
+    "run_id": "run-000200",
+    "status": "failure",
+    "score": 25,
+    "duration_ms": 3900,
+    "timestamp": "2026-01-01T03:20:00Z"
+  },
+  {
+    "run_id": "run-000201",
+    "status": "failure",
+    "score": 26,
+    "duration_ms": 3967,
+    "timestamp": "2026-01-01T03:21:00Z"
+  },
+  {
+    "run_id": "run-000202",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 1206,
+    "timestamp": "2026-01-01T03:22:00Z"
+  },
+  {
+    "run_id": "run-000203",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1911,
+    "timestamp": "2026-01-01T03:23:00Z"
+  },
+  {
+    "run_id": "run-000204",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 1948,
+    "timestamp": "2026-01-01T03:24:00Z"
+  },
+  {
+    "run_id": "run-000205",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 1985,
+    "timestamp": "2026-01-01T03:25:00Z"
+  },
+  {
+    "run_id": "run-000206",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 122,
+    "timestamp": "2026-01-01T03:26:00Z"
+  },
+  {
+    "run_id": "run-000207",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 159,
+    "timestamp": "2026-01-01T03:27:00Z"
+  },
+  {
+    "run_id": "run-000208",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 196,
+    "timestamp": "2026-01-01T03:28:00Z"
+  },
+  {
+    "run_id": "run-000209",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 233,
+    "timestamp": "2026-01-01T03:29:00Z"
+  },
+  {
+    "run_id": "run-000210",
+    "status": "failure",
+    "score": 35,
+    "duration_ms": 1070,
+    "timestamp": "2026-01-01T03:30:00Z"
+  },
+  {
+    "run_id": "run-000211",
+    "status": "failure",
+    "score": 36,
+    "duration_ms": 1137,
+    "timestamp": "2026-01-01T03:31:00Z"
+  },
+  {
+    "run_id": "run-000212",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1736,
+    "timestamp": "2026-01-01T03:32:00Z"
+  },
+  {
+    "run_id": "run-000213",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 381,
+    "timestamp": "2026-01-01T03:33:00Z"
+  },
+  {
+    "run_id": "run-000214",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 418,
+    "timestamp": "2026-01-01T03:34:00Z"
+  },
+  {
+    "run_id": "run-000215",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 455,
+    "timestamp": "2026-01-01T03:35:00Z"
+  },
+  {
+    "run_id": "run-000216",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 492,
+    "timestamp": "2026-01-01T03:36:00Z"
+  },
+  {
+    "run_id": "run-000217",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 529,
+    "timestamp": "2026-01-01T03:37:00Z"
+  },
+  {
+    "run_id": "run-000218",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 566,
+    "timestamp": "2026-01-01T03:38:00Z"
+  },
+  {
+    "run_id": "run-000219",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 603,
+    "timestamp": "2026-01-01T03:39:00Z"
+  },
+  {
+    "run_id": "run-000220",
+    "status": "failure",
+    "score": 45,
+    "duration_ms": 1740,
+    "timestamp": "2026-01-01T03:40:00Z"
+  },
+  {
+    "run_id": "run-000221",
+    "status": "failure",
+    "score": 46,
+    "duration_ms": 1807,
+    "timestamp": "2026-01-01T03:41:00Z"
+  },
+  {
+    "run_id": "run-000222",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2266,
+    "timestamp": "2026-01-01T03:42:00Z"
+  },
+  {
+    "run_id": "run-000223",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 751,
+    "timestamp": "2026-01-01T03:43:00Z"
+  },
+  {
+    "run_id": "run-000224",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 788,
+    "timestamp": "2026-01-01T03:44:00Z"
+  },
+  {
+    "run_id": "run-000225",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 825,
+    "timestamp": "2026-01-01T03:45:00Z"
+  },
+  {
+    "run_id": "run-000226",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 862,
+    "timestamp": "2026-01-01T03:46:00Z"
+  },
+  {
+    "run_id": "run-000227",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 899,
+    "timestamp": "2026-01-01T03:47:00Z"
+  },
+  {
+    "run_id": "run-000228",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 936,
+    "timestamp": "2026-01-01T03:48:00Z"
+  },
+  {
+    "run_id": "run-000229",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 973,
+    "timestamp": "2026-01-01T03:49:00Z"
+  },
+  {
+    "run_id": "run-000230",
+    "status": "failure",
+    "score": 10,
+    "duration_ms": 2410,
+    "timestamp": "2026-01-01T03:50:00Z"
+  },
+  {
+    "run_id": "run-000231",
+    "status": "failure",
+    "score": 11,
+    "duration_ms": 2477,
+    "timestamp": "2026-01-01T03:51:00Z"
+  },
+  {
+    "run_id": "run-000232",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 2796,
+    "timestamp": "2026-01-01T03:52:00Z"
+  },
+  {
+    "run_id": "run-000233",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 1121,
+    "timestamp": "2026-01-01T03:53:00Z"
+  },
+  {
+    "run_id": "run-000234",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1158,
+    "timestamp": "2026-01-01T03:54:00Z"
+  },
+  {
+    "run_id": "run-000235",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 1195,
+    "timestamp": "2026-01-01T03:55:00Z"
+  },
+  {
+    "run_id": "run-000236",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 1232,
+    "timestamp": "2026-01-01T03:56:00Z"
+  },
+  {
+    "run_id": "run-000237",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 1269,
+    "timestamp": "2026-01-01T03:57:00Z"
+  },
+  {
+    "run_id": "run-000238",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 1306,
+    "timestamp": "2026-01-01T03:58:00Z"
+  },
+  {
+    "run_id": "run-000239",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 1343,
+    "timestamp": "2026-01-01T03:59:00Z"
+  },
+  {
+    "run_id": "run-000240",
+    "status": "failure",
+    "score": 20,
+    "duration_ms": 3080,
+    "timestamp": "2026-01-01T04:00:00Z"
+  },
+  {
+    "run_id": "run-000241",
+    "status": "failure",
+    "score": 21,
+    "duration_ms": 3147,
+    "timestamp": "2026-01-01T04:01:00Z"
+  },
+  {
+    "run_id": "run-000242",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 826,
+    "timestamp": "2026-01-01T04:02:00Z"
+  },
+  {
+    "run_id": "run-000243",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 1491,
+    "timestamp": "2026-01-01T04:03:00Z"
+  },
+  {
+    "run_id": "run-000244",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 1528,
+    "timestamp": "2026-01-01T04:04:00Z"
+  },
+  {
+    "run_id": "run-000245",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 1565,
+    "timestamp": "2026-01-01T04:05:00Z"
+  },
+  {
+    "run_id": "run-000246",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1602,
+    "timestamp": "2026-01-01T04:06:00Z"
+  },
+  {
+    "run_id": "run-000247",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 1639,
+    "timestamp": "2026-01-01T04:07:00Z"
+  },
+  {
+    "run_id": "run-000248",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 1676,
+    "timestamp": "2026-01-01T04:08:00Z"
+  },
+  {
+    "run_id": "run-000249",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 1713,
+    "timestamp": "2026-01-01T04:09:00Z"
+  },
+  {
+    "run_id": "run-000250",
+    "status": "failure",
+    "score": 30,
+    "duration_ms": 3750,
+    "timestamp": "2026-01-01T04:10:00Z"
+  },
+  {
+    "run_id": "run-000251",
+    "status": "failure",
+    "score": 31,
+    "duration_ms": 3817,
+    "timestamp": "2026-01-01T04:11:00Z"
+  },
+  {
+    "run_id": "run-000252",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1356,
+    "timestamp": "2026-01-01T04:12:00Z"
+  },
+  {
+    "run_id": "run-000253",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1861,
+    "timestamp": "2026-01-01T04:13:00Z"
+  },
+  {
+    "run_id": "run-000254",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 1898,
+    "timestamp": "2026-01-01T04:14:00Z"
+  },
+  {
+    "run_id": "run-000255",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 1935,
+    "timestamp": "2026-01-01T04:15:00Z"
+  },
+  {
+    "run_id": "run-000256",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 1972,
+    "timestamp": "2026-01-01T04:16:00Z"
+  },
+  {
+    "run_id": "run-000257",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 109,
+    "timestamp": "2026-01-01T04:17:00Z"
+  },
+  {
+    "run_id": "run-000258",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 146,
+    "timestamp": "2026-01-01T04:18:00Z"
+  },
+  {
+    "run_id": "run-000259",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 183,
+    "timestamp": "2026-01-01T04:19:00Z"
+  },
+  {
+    "run_id": "run-000260",
+    "status": "failure",
+    "score": 40,
+    "duration_ms": 4420,
+    "timestamp": "2026-01-01T04:20:00Z"
+  },
+  {
+    "run_id": "run-000261",
+    "status": "failure",
+    "score": 41,
+    "duration_ms": 4487,
+    "timestamp": "2026-01-01T04:21:00Z"
+  },
+  {
+    "run_id": "run-000262",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 1886,
+    "timestamp": "2026-01-01T04:22:00Z"
+  },
+  {
+    "run_id": "run-000263",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 331,
+    "timestamp": "2026-01-01T04:23:00Z"
+  },
+  {
+    "run_id": "run-000264",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 368,
+    "timestamp": "2026-01-01T04:24:00Z"
+  },
+  {
+    "run_id": "run-000265",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 405,
+    "timestamp": "2026-01-01T04:25:00Z"
+  },
+  {
+    "run_id": "run-000266",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 442,
+    "timestamp": "2026-01-01T04:26:00Z"
+  },
+  {
+    "run_id": "run-000267",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 479,
+    "timestamp": "2026-01-01T04:27:00Z"
+  },
+  {
+    "run_id": "run-000268",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 516,
+    "timestamp": "2026-01-01T04:28:00Z"
+  },
+  {
+    "run_id": "run-000269",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 553,
+    "timestamp": "2026-01-01T04:29:00Z"
+  },
+  {
+    "run_id": "run-000270",
+    "status": "failure",
+    "score": 5,
+    "duration_ms": 1590,
+    "timestamp": "2026-01-01T04:30:00Z"
+  },
+  {
+    "run_id": "run-000271",
+    "status": "failure",
+    "score": 6,
+    "duration_ms": 1657,
+    "timestamp": "2026-01-01T04:31:00Z"
+  },
+  {
+    "run_id": "run-000272",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 2416,
+    "timestamp": "2026-01-01T04:32:00Z"
+  },
+  {
+    "run_id": "run-000273",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 701,
+    "timestamp": "2026-01-01T04:33:00Z"
+  },
+  {
+    "run_id": "run-000274",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 738,
+    "timestamp": "2026-01-01T04:34:00Z"
+  },
+  {
+    "run_id": "run-000275",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 775,
+    "timestamp": "2026-01-01T04:35:00Z"
+  },
+  {
+    "run_id": "run-000276",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 812,
+    "timestamp": "2026-01-01T04:36:00Z"
+  },
+  {
+    "run_id": "run-000277",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 849,
+    "timestamp": "2026-01-01T04:37:00Z"
+  },
+  {
+    "run_id": "run-000278",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 886,
+    "timestamp": "2026-01-01T04:38:00Z"
+  },
+  {
+    "run_id": "run-000279",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 923,
+    "timestamp": "2026-01-01T04:39:00Z"
+  },
+  {
+    "run_id": "run-000280",
+    "status": "failure",
+    "score": 15,
+    "duration_ms": 2260,
+    "timestamp": "2026-01-01T04:40:00Z"
+  },
+  {
+    "run_id": "run-000281",
+    "status": "failure",
+    "score": 16,
+    "duration_ms": 2327,
+    "timestamp": "2026-01-01T04:41:00Z"
+  },
+  {
+    "run_id": "run-000282",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2946,
+    "timestamp": "2026-01-01T04:42:00Z"
+  },
+  {
+    "run_id": "run-000283",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1071,
+    "timestamp": "2026-01-01T04:43:00Z"
+  },
+  {
+    "run_id": "run-000284",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1108,
+    "timestamp": "2026-01-01T04:44:00Z"
+  },
+  {
+    "run_id": "run-000285",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 1145,
+    "timestamp": "2026-01-01T04:45:00Z"
+  },
+  {
+    "run_id": "run-000286",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 1182,
+    "timestamp": "2026-01-01T04:46:00Z"
+  },
+  {
+    "run_id": "run-000287",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 1219,
+    "timestamp": "2026-01-01T04:47:00Z"
+  },
+  {
+    "run_id": "run-000288",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 1256,
+    "timestamp": "2026-01-01T04:48:00Z"
+  },
+  {
+    "run_id": "run-000289",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 1293,
+    "timestamp": "2026-01-01T04:49:00Z"
+  },
+  {
+    "run_id": "run-000290",
+    "status": "failure",
+    "score": 25,
+    "duration_ms": 2930,
+    "timestamp": "2026-01-01T04:50:00Z"
+  },
+  {
+    "run_id": "run-000291",
+    "status": "failure",
+    "score": 26,
+    "duration_ms": 2997,
+    "timestamp": "2026-01-01T04:51:00Z"
+  },
+  {
+    "run_id": "run-000292",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 976,
+    "timestamp": "2026-01-01T04:52:00Z"
+  },
+  {
+    "run_id": "run-000293",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1441,
+    "timestamp": "2026-01-01T04:53:00Z"
+  },
+  {
+    "run_id": "run-000294",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1478,
+    "timestamp": "2026-01-01T04:54:00Z"
+  },
+  {
+    "run_id": "run-000295",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 1515,
+    "timestamp": "2026-01-01T04:55:00Z"
+  },
+  {
+    "run_id": "run-000296",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1552,
+    "timestamp": "2026-01-01T04:56:00Z"
+  },
+  {
+    "run_id": "run-000297",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 1589,
+    "timestamp": "2026-01-01T04:57:00Z"
+  },
+  {
+    "run_id": "run-000298",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 1626,
+    "timestamp": "2026-01-01T04:58:00Z"
+  },
+  {
+    "run_id": "run-000299",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 1663,
+    "timestamp": "2026-01-01T04:59:00Z"
+  },
+  {
+    "run_id": "run-000300",
+    "status": "failure",
+    "score": 35,
+    "duration_ms": 3600,
+    "timestamp": "2026-01-01T05:00:00Z"
+  },
+  {
+    "run_id": "run-000301",
+    "status": "failure",
+    "score": 36,
+    "duration_ms": 3667,
+    "timestamp": "2026-01-01T05:01:00Z"
+  },
+  {
+    "run_id": "run-000302",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1506,
+    "timestamp": "2026-01-01T05:02:00Z"
+  },
+  {
+    "run_id": "run-000303",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1811,
+    "timestamp": "2026-01-01T05:03:00Z"
+  },
+  {
+    "run_id": "run-000304",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1848,
+    "timestamp": "2026-01-01T05:04:00Z"
+  },
+  {
+    "run_id": "run-000305",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 1885,
+    "timestamp": "2026-01-01T05:05:00Z"
+  },
+  {
+    "run_id": "run-000306",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 1922,
+    "timestamp": "2026-01-01T05:06:00Z"
+  },
+  {
+    "run_id": "run-000307",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 1959,
+    "timestamp": "2026-01-01T05:07:00Z"
+  },
+  {
+    "run_id": "run-000308",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1996,
+    "timestamp": "2026-01-01T05:08:00Z"
+  },
+  {
+    "run_id": "run-000309",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 133,
+    "timestamp": "2026-01-01T05:09:00Z"
+  },
+  {
+    "run_id": "run-000310",
+    "status": "failure",
+    "score": 45,
+    "duration_ms": 4270,
+    "timestamp": "2026-01-01T05:10:00Z"
+  },
+  {
+    "run_id": "run-000311",
+    "status": "failure",
+    "score": 46,
+    "duration_ms": 4337,
+    "timestamp": "2026-01-01T05:11:00Z"
+  },
+  {
+    "run_id": "run-000312",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2036,
+    "timestamp": "2026-01-01T05:12:00Z"
+  },
+  {
+    "run_id": "run-000313",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 281,
+    "timestamp": "2026-01-01T05:13:00Z"
+  },
+  {
+    "run_id": "run-000314",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 318,
+    "timestamp": "2026-01-01T05:14:00Z"
+  },
+  {
+    "run_id": "run-000315",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 355,
+    "timestamp": "2026-01-01T05:15:00Z"
+  },
+  {
+    "run_id": "run-000316",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 392,
+    "timestamp": "2026-01-01T05:16:00Z"
+  },
+  {
+    "run_id": "run-000317",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 429,
+    "timestamp": "2026-01-01T05:17:00Z"
+  },
+  {
+    "run_id": "run-000318",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 466,
+    "timestamp": "2026-01-01T05:18:00Z"
+  },
+  {
+    "run_id": "run-000319",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 503,
+    "timestamp": "2026-01-01T05:19:00Z"
+  },
+  {
+    "run_id": "run-000320",
+    "status": "failure",
+    "score": 10,
+    "duration_ms": 1440,
+    "timestamp": "2026-01-01T05:20:00Z"
+  },
+  {
+    "run_id": "run-000321",
+    "status": "failure",
+    "score": 11,
+    "duration_ms": 1507,
+    "timestamp": "2026-01-01T05:21:00Z"
+  },
+  {
+    "run_id": "run-000322",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 2566,
+    "timestamp": "2026-01-01T05:22:00Z"
+  },
+  {
+    "run_id": "run-000323",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 651,
+    "timestamp": "2026-01-01T05:23:00Z"
+  },
+  {
+    "run_id": "run-000324",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 688,
+    "timestamp": "2026-01-01T05:24:00Z"
+  },
+  {
+    "run_id": "run-000325",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 725,
+    "timestamp": "2026-01-01T05:25:00Z"
+  },
+  {
+    "run_id": "run-000326",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 762,
+    "timestamp": "2026-01-01T05:26:00Z"
+  },
+  {
+    "run_id": "run-000327",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 799,
+    "timestamp": "2026-01-01T05:27:00Z"
+  },
+  {
+    "run_id": "run-000328",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 836,
+    "timestamp": "2026-01-01T05:28:00Z"
+  },
+  {
+    "run_id": "run-000329",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 873,
+    "timestamp": "2026-01-01T05:29:00Z"
+  },
+  {
+    "run_id": "run-000330",
+    "status": "failure",
+    "score": 20,
+    "duration_ms": 2110,
+    "timestamp": "2026-01-01T05:30:00Z"
+  },
+  {
+    "run_id": "run-000331",
+    "status": "failure",
+    "score": 21,
+    "duration_ms": 2177,
+    "timestamp": "2026-01-01T05:31:00Z"
+  },
+  {
+    "run_id": "run-000332",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 596,
+    "timestamp": "2026-01-01T05:32:00Z"
+  },
+  {
+    "run_id": "run-000333",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 1021,
+    "timestamp": "2026-01-01T05:33:00Z"
+  },
+  {
+    "run_id": "run-000334",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1058,
+    "timestamp": "2026-01-01T05:34:00Z"
+  },
+  {
+    "run_id": "run-000335",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1095,
+    "timestamp": "2026-01-01T05:35:00Z"
+  },
+  {
+    "run_id": "run-000336",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 1132,
+    "timestamp": "2026-01-01T05:36:00Z"
+  },
+  {
+    "run_id": "run-000337",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 1169,
+    "timestamp": "2026-01-01T05:37:00Z"
+  },
+  {
+    "run_id": "run-000338",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 1206,
+    "timestamp": "2026-01-01T05:38:00Z"
+  },
+  {
+    "run_id": "run-000339",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1243,
+    "timestamp": "2026-01-01T05:39:00Z"
+  },
+  {
+    "run_id": "run-000340",
+    "status": "failure",
+    "score": 30,
+    "duration_ms": 2780,
+    "timestamp": "2026-01-01T05:40:00Z"
+  },
+  {
+    "run_id": "run-000341",
+    "status": "failure",
+    "score": 31,
+    "duration_ms": 2847,
+    "timestamp": "2026-01-01T05:41:00Z"
+  },
+  {
+    "run_id": "run-000342",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1126,
+    "timestamp": "2026-01-01T05:42:00Z"
+  },
+  {
+    "run_id": "run-000343",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1391,
+    "timestamp": "2026-01-01T05:43:00Z"
+  },
+  {
+    "run_id": "run-000344",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1428,
+    "timestamp": "2026-01-01T05:44:00Z"
+  },
+  {
+    "run_id": "run-000345",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1465,
+    "timestamp": "2026-01-01T05:45:00Z"
+  },
+  {
+    "run_id": "run-000346",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1502,
+    "timestamp": "2026-01-01T05:46:00Z"
+  },
+  {
+    "run_id": "run-000347",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 1539,
+    "timestamp": "2026-01-01T05:47:00Z"
+  },
+  {
+    "run_id": "run-000348",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 1576,
+    "timestamp": "2026-01-01T05:48:00Z"
+  },
+  {
+    "run_id": "run-000349",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 1613,
+    "timestamp": "2026-01-01T05:49:00Z"
+  },
+  {
+    "run_id": "run-000350",
+    "status": "failure",
+    "score": 40,
+    "duration_ms": 3450,
+    "timestamp": "2026-01-01T05:50:00Z"
+  },
+  {
+    "run_id": "run-000351",
+    "status": "failure",
+    "score": 41,
+    "duration_ms": 3517,
+    "timestamp": "2026-01-01T05:51:00Z"
+  },
+  {
+    "run_id": "run-000352",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 1656,
+    "timestamp": "2026-01-01T05:52:00Z"
+  },
+  {
+    "run_id": "run-000353",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 1761,
+    "timestamp": "2026-01-01T05:53:00Z"
+  },
+  {
+    "run_id": "run-000354",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 1798,
+    "timestamp": "2026-01-01T05:54:00Z"
+  },
+  {
+    "run_id": "run-000355",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1835,
+    "timestamp": "2026-01-01T05:55:00Z"
+  },
+  {
+    "run_id": "run-000356",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1872,
+    "timestamp": "2026-01-01T05:56:00Z"
+  },
+  {
+    "run_id": "run-000357",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 1909,
+    "timestamp": "2026-01-01T05:57:00Z"
+  },
+  {
+    "run_id": "run-000358",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1946,
+    "timestamp": "2026-01-01T05:58:00Z"
+  },
+  {
+    "run_id": "run-000359",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 1983,
+    "timestamp": "2026-01-01T05:59:00Z"
+  },
+  {
+    "run_id": "run-000360",
+    "status": "failure",
+    "score": 5,
+    "duration_ms": 4120,
+    "timestamp": "2026-01-01T06:00:00Z"
+  },
+  {
+    "run_id": "run-000361",
+    "status": "failure",
+    "score": 6,
+    "duration_ms": 4187,
+    "timestamp": "2026-01-01T06:01:00Z"
+  },
+  {
+    "run_id": "run-000362",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 2186,
+    "timestamp": "2026-01-01T06:02:00Z"
+  },
+  {
+    "run_id": "run-000363",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 231,
+    "timestamp": "2026-01-01T06:03:00Z"
+  },
+  {
+    "run_id": "run-000364",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 268,
+    "timestamp": "2026-01-01T06:04:00Z"
+  },
+  {
+    "run_id": "run-000365",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 305,
+    "timestamp": "2026-01-01T06:05:00Z"
+  },
+  {
+    "run_id": "run-000366",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 342,
+    "timestamp": "2026-01-01T06:06:00Z"
+  },
+  {
+    "run_id": "run-000367",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 379,
+    "timestamp": "2026-01-01T06:07:00Z"
+  },
+  {
+    "run_id": "run-000368",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 416,
+    "timestamp": "2026-01-01T06:08:00Z"
+  },
+  {
+    "run_id": "run-000369",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 453,
+    "timestamp": "2026-01-01T06:09:00Z"
+  },
+  {
+    "run_id": "run-000370",
+    "status": "failure",
+    "score": 15,
+    "duration_ms": 1290,
+    "timestamp": "2026-01-01T06:10:00Z"
+  },
+  {
+    "run_id": "run-000371",
+    "status": "failure",
+    "score": 16,
+    "duration_ms": 1357,
+    "timestamp": "2026-01-01T06:11:00Z"
+  },
+  {
+    "run_id": "run-000372",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2716,
+    "timestamp": "2026-01-01T06:12:00Z"
+  },
+  {
+    "run_id": "run-000373",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 601,
+    "timestamp": "2026-01-01T06:13:00Z"
+  },
+  {
+    "run_id": "run-000374",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 638,
+    "timestamp": "2026-01-01T06:14:00Z"
+  },
+  {
+    "run_id": "run-000375",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 675,
+    "timestamp": "2026-01-01T06:15:00Z"
+  },
+  {
+    "run_id": "run-000376",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 712,
+    "timestamp": "2026-01-01T06:16:00Z"
+  },
+  {
+    "run_id": "run-000377",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 749,
+    "timestamp": "2026-01-01T06:17:00Z"
+  },
+  {
+    "run_id": "run-000378",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 786,
+    "timestamp": "2026-01-01T06:18:00Z"
+  },
+  {
+    "run_id": "run-000379",
+    "status": "success",
+    "score": 77,
+    "duration_ms": 823,
+    "timestamp": "2026-01-01T06:19:00Z"
+  },
+  {
+    "run_id": "run-000380",
+    "status": "failure",
+    "score": 25,
+    "duration_ms": 1960,
+    "timestamp": "2026-01-01T06:20:00Z"
+  },
+  {
+    "run_id": "run-000381",
+    "status": "failure",
+    "score": 26,
+    "duration_ms": 2027,
+    "timestamp": "2026-01-01T06:21:00Z"
+  },
+  {
+    "run_id": "run-000382",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 746,
+    "timestamp": "2026-01-01T06:22:00Z"
+  },
+  {
+    "run_id": "run-000383",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 971,
+    "timestamp": "2026-01-01T06:23:00Z"
+  },
+  {
+    "run_id": "run-000384",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 1008,
+    "timestamp": "2026-01-01T06:24:00Z"
+  },
+  {
+    "run_id": "run-000385",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 1045,
+    "timestamp": "2026-01-01T06:25:00Z"
+  },
+  {
+    "run_id": "run-000386",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1082,
+    "timestamp": "2026-01-01T06:26:00Z"
+  },
+  {
+    "run_id": "run-000387",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1119,
+    "timestamp": "2026-01-01T06:27:00Z"
+  },
+  {
+    "run_id": "run-000388",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 1156,
+    "timestamp": "2026-01-01T06:28:00Z"
+  },
+  {
+    "run_id": "run-000389",
+    "status": "success",
+    "score": 87,
+    "duration_ms": 1193,
+    "timestamp": "2026-01-01T06:29:00Z"
+  },
+  {
+    "run_id": "run-000390",
+    "status": "failure",
+    "score": 35,
+    "duration_ms": 2630,
+    "timestamp": "2026-01-01T06:30:00Z"
+  },
+  {
+    "run_id": "run-000391",
+    "status": "failure",
+    "score": 36,
+    "duration_ms": 2697,
+    "timestamp": "2026-01-01T06:31:00Z"
+  },
+  {
+    "run_id": "run-000392",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1276,
+    "timestamp": "2026-01-01T06:32:00Z"
+  },
+  {
+    "run_id": "run-000393",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 1341,
+    "timestamp": "2026-01-01T06:33:00Z"
+  },
+  {
+    "run_id": "run-000394",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 1378,
+    "timestamp": "2026-01-01T06:34:00Z"
+  },
+  {
+    "run_id": "run-000395",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 1415,
+    "timestamp": "2026-01-01T06:35:00Z"
+  },
+  {
+    "run_id": "run-000396",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1452,
+    "timestamp": "2026-01-01T06:36:00Z"
+  },
+  {
+    "run_id": "run-000397",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1489,
+    "timestamp": "2026-01-01T06:37:00Z"
+  },
+  {
+    "run_id": "run-000398",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 1526,
+    "timestamp": "2026-01-01T06:38:00Z"
+  },
+  {
+    "run_id": "run-000399",
+    "status": "success",
+    "score": 97,
+    "duration_ms": 1563,
+    "timestamp": "2026-01-01T06:39:00Z"
+  },
+  {
+    "run_id": "run-000400",
+    "status": "failure",
+    "score": 45,
+    "duration_ms": 3300,
+    "timestamp": "2026-01-01T06:40:00Z"
+  },
+  {
+    "run_id": "run-000401",
+    "status": "failure",
+    "score": 46,
+    "duration_ms": 3367,
+    "timestamp": "2026-01-01T06:41:00Z"
+  },
+  {
+    "run_id": "run-000402",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1806,
+    "timestamp": "2026-01-01T06:42:00Z"
+  },
+  {
+    "run_id": "run-000403",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 1711,
+    "timestamp": "2026-01-01T06:43:00Z"
+  },
+  {
+    "run_id": "run-000404",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 1748,
+    "timestamp": "2026-01-01T06:44:00Z"
+  },
+  {
+    "run_id": "run-000405",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1785,
+    "timestamp": "2026-01-01T06:45:00Z"
+  },
+  {
+    "run_id": "run-000406",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1822,
+    "timestamp": "2026-01-01T06:46:00Z"
+  },
+  {
+    "run_id": "run-000407",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1859,
+    "timestamp": "2026-01-01T06:47:00Z"
+  },
+  {
+    "run_id": "run-000408",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1896,
+    "timestamp": "2026-01-01T06:48:00Z"
+  },
+  {
+    "run_id": "run-000409",
+    "status": "success",
+    "score": 76,
+    "duration_ms": 1933,
+    "timestamp": "2026-01-01T06:49:00Z"
+  },
+  {
+    "run_id": "run-000410",
+    "status": "failure",
+    "score": 10,
+    "duration_ms": 3970,
+    "timestamp": "2026-01-01T06:50:00Z"
+  },
+  {
+    "run_id": "run-000411",
+    "status": "failure",
+    "score": 11,
+    "duration_ms": 4037,
+    "timestamp": "2026-01-01T06:51:00Z"
+  },
+  {
+    "run_id": "run-000412",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 2336,
+    "timestamp": "2026-01-01T06:52:00Z"
+  },
+  {
+    "run_id": "run-000413",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 181,
+    "timestamp": "2026-01-01T06:53:00Z"
+  },
+  {
+    "run_id": "run-000414",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 218,
+    "timestamp": "2026-01-01T06:54:00Z"
+  },
+  {
+    "run_id": "run-000415",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 255,
+    "timestamp": "2026-01-01T06:55:00Z"
+  },
+  {
+    "run_id": "run-000416",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 292,
+    "timestamp": "2026-01-01T06:56:00Z"
+  },
+  {
+    "run_id": "run-000417",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 329,
+    "timestamp": "2026-01-01T06:57:00Z"
+  },
+  {
+    "run_id": "run-000418",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 366,
+    "timestamp": "2026-01-01T06:58:00Z"
+  },
+  {
+    "run_id": "run-000419",
+    "status": "success",
+    "score": 86,
+    "duration_ms": 403,
+    "timestamp": "2026-01-01T06:59:00Z"
+  },
+  {
+    "run_id": "run-000420",
+    "status": "failure",
+    "score": 20,
+    "duration_ms": 1140,
+    "timestamp": "2026-01-01T07:00:00Z"
+  },
+  {
+    "run_id": "run-000421",
+    "status": "failure",
+    "score": 21,
+    "duration_ms": 1207,
+    "timestamp": "2026-01-01T07:01:00Z"
+  },
+  {
+    "run_id": "run-000422",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 2866,
+    "timestamp": "2026-01-01T07:02:00Z"
+  },
+  {
+    "run_id": "run-000423",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 551,
+    "timestamp": "2026-01-01T07:03:00Z"
+  },
+  {
+    "run_id": "run-000424",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 588,
+    "timestamp": "2026-01-01T07:04:00Z"
+  },
+  {
+    "run_id": "run-000425",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 625,
+    "timestamp": "2026-01-01T07:05:00Z"
+  },
+  {
+    "run_id": "run-000426",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 662,
+    "timestamp": "2026-01-01T07:06:00Z"
+  },
+  {
+    "run_id": "run-000427",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 699,
+    "timestamp": "2026-01-01T07:07:00Z"
+  },
+  {
+    "run_id": "run-000428",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 736,
+    "timestamp": "2026-01-01T07:08:00Z"
+  },
+  {
+    "run_id": "run-000429",
+    "status": "success",
+    "score": 96,
+    "duration_ms": 773,
+    "timestamp": "2026-01-01T07:09:00Z"
+  },
+  {
+    "run_id": "run-000430",
+    "status": "failure",
+    "score": 30,
+    "duration_ms": 1810,
+    "timestamp": "2026-01-01T07:10:00Z"
+  },
+  {
+    "run_id": "run-000431",
+    "status": "failure",
+    "score": 31,
+    "duration_ms": 1877,
+    "timestamp": "2026-01-01T07:11:00Z"
+  },
+  {
+    "run_id": "run-000432",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 896,
+    "timestamp": "2026-01-01T07:12:00Z"
+  },
+  {
+    "run_id": "run-000433",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 921,
+    "timestamp": "2026-01-01T07:13:00Z"
+  },
+  {
+    "run_id": "run-000434",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 958,
+    "timestamp": "2026-01-01T07:14:00Z"
+  },
+  {
+    "run_id": "run-000435",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 995,
+    "timestamp": "2026-01-01T07:15:00Z"
+  },
+  {
+    "run_id": "run-000436",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1032,
+    "timestamp": "2026-01-01T07:16:00Z"
+  },
+  {
+    "run_id": "run-000437",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1069,
+    "timestamp": "2026-01-01T07:17:00Z"
+  },
+  {
+    "run_id": "run-000438",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 1106,
+    "timestamp": "2026-01-01T07:18:00Z"
+  },
+  {
+    "run_id": "run-000439",
+    "status": "success",
+    "score": 75,
+    "duration_ms": 1143,
+    "timestamp": "2026-01-01T07:19:00Z"
+  },
+  {
+    "run_id": "run-000440",
+    "status": "failure",
+    "score": 40,
+    "duration_ms": 2480,
+    "timestamp": "2026-01-01T07:20:00Z"
+  },
+  {
+    "run_id": "run-000441",
+    "status": "failure",
+    "score": 41,
+    "duration_ms": 2547,
+    "timestamp": "2026-01-01T07:21:00Z"
+  },
+  {
+    "run_id": "run-000442",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 1426,
+    "timestamp": "2026-01-01T07:22:00Z"
+  },
+  {
+    "run_id": "run-000443",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 1291,
+    "timestamp": "2026-01-01T07:23:00Z"
+  },
+  {
+    "run_id": "run-000444",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 1328,
+    "timestamp": "2026-01-01T07:24:00Z"
+  },
+  {
+    "run_id": "run-000445",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 1365,
+    "timestamp": "2026-01-01T07:25:00Z"
+  },
+  {
+    "run_id": "run-000446",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 1402,
+    "timestamp": "2026-01-01T07:26:00Z"
+  },
+  {
+    "run_id": "run-000447",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 1439,
+    "timestamp": "2026-01-01T07:27:00Z"
+  },
+  {
+    "run_id": "run-000448",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 1476,
+    "timestamp": "2026-01-01T07:28:00Z"
+  },
+  {
+    "run_id": "run-000449",
+    "status": "success",
+    "score": 85,
+    "duration_ms": 1513,
+    "timestamp": "2026-01-01T07:29:00Z"
+  },
+  {
+    "run_id": "run-000450",
+    "status": "failure",
+    "score": 5,
+    "duration_ms": 3150,
+    "timestamp": "2026-01-01T07:30:00Z"
+  },
+  {
+    "run_id": "run-000451",
+    "status": "failure",
+    "score": 6,
+    "duration_ms": 3217,
+    "timestamp": "2026-01-01T07:31:00Z"
+  },
+  {
+    "run_id": "run-000452",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1956,
+    "timestamp": "2026-01-01T07:32:00Z"
+  },
+  {
+    "run_id": "run-000453",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 1661,
+    "timestamp": "2026-01-01T07:33:00Z"
+  },
+  {
+    "run_id": "run-000454",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 1698,
+    "timestamp": "2026-01-01T07:34:00Z"
+  },
+  {
+    "run_id": "run-000455",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 1735,
+    "timestamp": "2026-01-01T07:35:00Z"
+  },
+  {
+    "run_id": "run-000456",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 1772,
+    "timestamp": "2026-01-01T07:36:00Z"
+  },
+  {
+    "run_id": "run-000457",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 1809,
+    "timestamp": "2026-01-01T07:37:00Z"
+  },
+  {
+    "run_id": "run-000458",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1846,
+    "timestamp": "2026-01-01T07:38:00Z"
+  },
+  {
+    "run_id": "run-000459",
+    "status": "success",
+    "score": 95,
+    "duration_ms": 1883,
+    "timestamp": "2026-01-01T07:39:00Z"
+  },
+  {
+    "run_id": "run-000460",
+    "status": "failure",
+    "score": 15,
+    "duration_ms": 3820,
+    "timestamp": "2026-01-01T07:40:00Z"
+  },
+  {
+    "run_id": "run-000461",
+    "status": "failure",
+    "score": 16,
+    "duration_ms": 3887,
+    "timestamp": "2026-01-01T07:41:00Z"
+  },
+  {
+    "run_id": "run-000462",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 2486,
+    "timestamp": "2026-01-01T07:42:00Z"
+  },
+  {
+    "run_id": "run-000463",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 131,
+    "timestamp": "2026-01-01T07:43:00Z"
+  },
+  {
+    "run_id": "run-000464",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 168,
+    "timestamp": "2026-01-01T07:44:00Z"
+  },
+  {
+    "run_id": "run-000465",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 205,
+    "timestamp": "2026-01-01T07:45:00Z"
+  },
+  {
+    "run_id": "run-000466",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 242,
+    "timestamp": "2026-01-01T07:46:00Z"
+  },
+  {
+    "run_id": "run-000467",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 279,
+    "timestamp": "2026-01-01T07:47:00Z"
+  },
+  {
+    "run_id": "run-000468",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 316,
+    "timestamp": "2026-01-01T07:48:00Z"
+  },
+  {
+    "run_id": "run-000469",
+    "status": "success",
+    "score": 74,
+    "duration_ms": 353,
+    "timestamp": "2026-01-01T07:49:00Z"
+  },
+  {
+    "run_id": "run-000470",
+    "status": "failure",
+    "score": 25,
+    "duration_ms": 4490,
+    "timestamp": "2026-01-01T07:50:00Z"
+  },
+  {
+    "run_id": "run-000471",
+    "status": "failure",
+    "score": 26,
+    "duration_ms": 1057,
+    "timestamp": "2026-01-01T07:51:00Z"
+  },
+  {
+    "run_id": "run-000472",
+    "status": "pending",
+    "score": 62,
+    "duration_ms": 516,
+    "timestamp": "2026-01-01T07:52:00Z"
+  },
+  {
+    "run_id": "run-000473",
+    "status": "success",
+    "score": 78,
+    "duration_ms": 501,
+    "timestamp": "2026-01-01T07:53:00Z"
+  },
+  {
+    "run_id": "run-000474",
+    "status": "success",
+    "score": 79,
+    "duration_ms": 538,
+    "timestamp": "2026-01-01T07:54:00Z"
+  },
+  {
+    "run_id": "run-000475",
+    "status": "success",
+    "score": 80,
+    "duration_ms": 575,
+    "timestamp": "2026-01-01T07:55:00Z"
+  },
+  {
+    "run_id": "run-000476",
+    "status": "success",
+    "score": 81,
+    "duration_ms": 612,
+    "timestamp": "2026-01-01T07:56:00Z"
+  },
+  {
+    "run_id": "run-000477",
+    "status": "success",
+    "score": 82,
+    "duration_ms": 649,
+    "timestamp": "2026-01-01T07:57:00Z"
+  },
+  {
+    "run_id": "run-000478",
+    "status": "success",
+    "score": 83,
+    "duration_ms": 686,
+    "timestamp": "2026-01-01T07:58:00Z"
+  },
+  {
+    "run_id": "run-000479",
+    "status": "success",
+    "score": 84,
+    "duration_ms": 723,
+    "timestamp": "2026-01-01T07:59:00Z"
+  },
+  {
+    "run_id": "run-000480",
+    "status": "failure",
+    "score": 35,
+    "duration_ms": 1660,
+    "timestamp": "2026-01-01T08:00:00Z"
+  },
+  {
+    "run_id": "run-000481",
+    "status": "failure",
+    "score": 36,
+    "duration_ms": 1727,
+    "timestamp": "2026-01-01T08:01:00Z"
+  },
+  {
+    "run_id": "run-000482",
+    "status": "pending",
+    "score": 42,
+    "duration_ms": 1046,
+    "timestamp": "2026-01-01T08:02:00Z"
+  },
+  {
+    "run_id": "run-000483",
+    "status": "success",
+    "score": 88,
+    "duration_ms": 871,
+    "timestamp": "2026-01-01T08:03:00Z"
+  },
+  {
+    "run_id": "run-000484",
+    "status": "success",
+    "score": 89,
+    "duration_ms": 908,
+    "timestamp": "2026-01-01T08:04:00Z"
+  },
+  {
+    "run_id": "run-000485",
+    "status": "success",
+    "score": 90,
+    "duration_ms": 945,
+    "timestamp": "2026-01-01T08:05:00Z"
+  },
+  {
+    "run_id": "run-000486",
+    "status": "success",
+    "score": 91,
+    "duration_ms": 982,
+    "timestamp": "2026-01-01T08:06:00Z"
+  },
+  {
+    "run_id": "run-000487",
+    "status": "success",
+    "score": 92,
+    "duration_ms": 1019,
+    "timestamp": "2026-01-01T08:07:00Z"
+  },
+  {
+    "run_id": "run-000488",
+    "status": "success",
+    "score": 93,
+    "duration_ms": 1056,
+    "timestamp": "2026-01-01T08:08:00Z"
+  },
+  {
+    "run_id": "run-000489",
+    "status": "success",
+    "score": 94,
+    "duration_ms": 1093,
+    "timestamp": "2026-01-01T08:09:00Z"
+  },
+  {
+    "run_id": "run-000490",
+    "status": "failure",
+    "score": 45,
+    "duration_ms": 2330,
+    "timestamp": "2026-01-01T08:10:00Z"
+  },
+  {
+    "run_id": "run-000491",
+    "status": "failure",
+    "score": 46,
+    "duration_ms": 2397,
+    "timestamp": "2026-01-01T08:11:00Z"
+  },
+  {
+    "run_id": "run-000492",
+    "status": "pending",
+    "score": 52,
+    "duration_ms": 1576,
+    "timestamp": "2026-01-01T08:12:00Z"
+  },
+  {
+    "run_id": "run-000493",
+    "status": "success",
+    "score": 98,
+    "duration_ms": 1241,
+    "timestamp": "2026-01-01T08:13:00Z"
+  },
+  {
+    "run_id": "run-000494",
+    "status": "success",
+    "score": 99,
+    "duration_ms": 1278,
+    "timestamp": "2026-01-01T08:14:00Z"
+  },
+  {
+    "run_id": "run-000495",
+    "status": "success",
+    "score": 100,
+    "duration_ms": 1315,
+    "timestamp": "2026-01-01T08:15:00Z"
+  },
+  {
+    "run_id": "run-000496",
+    "status": "success",
+    "score": 70,
+    "duration_ms": 1352,
+    "timestamp": "2026-01-01T08:16:00Z"
+  },
+  {
+    "run_id": "run-000497",
+    "status": "success",
+    "score": 71,
+    "duration_ms": 1389,
+    "timestamp": "2026-01-01T08:17:00Z"
+  },
+  {
+    "run_id": "run-000498",
+    "status": "success",
+    "score": 72,
+    "duration_ms": 1426,
+    "timestamp": "2026-01-01T08:18:00Z"
+  },
+  {
+    "run_id": "run-000499",
+    "status": "success",
+    "score": 73,
+    "duration_ms": 1463,
+    "timestamp": "2026-01-01T08:19:00Z"
+  },
+  {
+    "run_id": "run-000500",
+    "status": "failure",
+    "score": 10,
+    "duration_ms": 3000,
+    "timestamp": "2026-01-01T08:20:00Z"
+  }
+]
